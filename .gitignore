@@ -1,0 +1,39 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Large CSV files (data files that can be regenerated)
+data5.csv
+data6.csv
+data8.csv
+konkani_parallel.csv
+konkani_english_konkani.csv
+konkani_mono.csv
+konkani_mono_devanagari.csv
+konkani_mono_roman.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (optional - uncomment if needed)
+# *.pth
+# *.pkl
